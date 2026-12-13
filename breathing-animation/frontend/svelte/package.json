@@ -6,6 +6,6 @@
     "svelte": "^5.55.9"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0"
+    "@modelcontextprotocol/sdk": "^1.32.2"
   }
 }
